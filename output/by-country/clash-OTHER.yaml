@@ -5,20 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: nl2-cf.manicoder.ir
-  port: 443
+  server: 188.114.99.137
+  port: 80
   udp: true
-  type: vless
-  uuid: 26e32143-1d5a-411f-900a-4609300c4f1f
-  tls: true
-  servername: nl2-cf.manicoder.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /qqBV1VN6xIWqXkG0XXU4h
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /ws
     headers:
-      Host: nl2-cf.manicoder.ir
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
