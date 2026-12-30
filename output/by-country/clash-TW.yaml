@@ -34,6 +34,14 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
   server: 130.94.36.68
   port: 443
   udp: true
@@ -46,14 +54,6 @@ proxies:
     short-id: 5d8f27f6f68c50ed
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaohe
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world%25255cu0026insecure%25253d1%25255cu0026allowinsecure%25253d1
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
